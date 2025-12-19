@@ -1,5 +1,3 @@
-# Architecture
-
 ResumeForge follows a modern, serverless architecture optimized for scalability and security.
 
 ## System Diagram
