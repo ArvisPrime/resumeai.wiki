@@ -1,5 +1,3 @@
-# Security
-
 ResumeForge implements multiple layers of security to protect your credentials and data.
 
 ## Credential Management
