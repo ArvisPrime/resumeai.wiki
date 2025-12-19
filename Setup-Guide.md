@@ -1,5 +1,3 @@
-# Setup Guide
-
 This guide walks you through setting up ResumeForge from scratch.
 
 ## Prerequisites
